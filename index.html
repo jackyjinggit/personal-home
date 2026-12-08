@@ -459,9 +459,33 @@
       <h3>INTERCITY HACK<span class="badge gray">参赛</span></h3>
       <p>城市间黑客松，已有 MVP 排程与分工。</p>
     </div>
-    <div class="card">
-      <h3>知乎黑客松校园季<span class="badge gray">参赛</span></h3>
-      <p>已完成技术指南，按赛题节奏推进。</p>
+    <div class="card" style="background: var(--accent-50); border-left: 4px solid var(--accent-600); grid-column: 1 / -1;">
+      <h3 style="margin: 0 0 var(--space-2);">知乎黑客松 · 校园新锐季 —— 笔墨流心<span class="badge green">初赛已投递</span></h3>
+      <p style="margin: var(--space-2) 0;">3D 互动叙事：把「笔墨」做成可游览的空间，从入口动画到八座模型场景，一条可点、可转、可听的动线。</p>
+      <ul style="margin: var(--space-2) 0; padding-left: var(--space-5);">
+        <li>团队初赛件，已按赛期投递；本人负责交互与性能主线</li>
+        <li>首屏在 3 Mbps 慢网下从 <strong>26.5s 压到 10.9s</strong>，实拍 A/B 视觉无损（像素差 0.53/255）</li>
+        <li>修掉一个上线多日的可读性缺陷（toast 对比度 1.28:1 → 10.38:1），并补静态闸防复发</li>
+      </ul>
+      <p class="muted" style="margin: var(--space-2) 0;"><strong>可玩：</strong><a href="https://naughty-chicken-d3ftih1x13c58251-1459612981.tcloudbaseapp.com" target="_blank" rel="noopener">在线体验 ↗</a>（公网，实测可达）· 演示成片 8:54 / 1080p</p>
+    </div>
+    <div class="card" style="background: var(--accent-50); border-left: 4px solid var(--accent-600); grid-column: 1 / -1;">
+      <h3 style="margin: 0 0 var(--space-2);">寻环 · PANDA JAM 48H —— 一个带口红的男人<span class="badge green">48 小时完赛</span></h3>
+      <p style="margin: var(--space-2) 0;">Ren'Py 互动叙事，48 小时从创意到可玩：一支口红、一个茶包、一本笔记本、一枚信标，四个道具串成一条可探索的短篇。</p>
+      <ul style="margin: var(--space-2) 0; padding-left: var(--space-5);">
+        <li>单人完成：叙事、美术资产、交互逻辑与提交物料一条龙</li>
+        <li>Windows 版可作为下载游玩</li>
+      </ul>
+      <p class="muted" style="margin: var(--space-2) 0;"><strong>可玩：</strong><a href="https://github.com/jackyjinggit/seek-loop/releases" target="_blank" rel="noopener">下载 Windows 版 ↗</a> · <a href="https://github.com/jackyjinggit/seek-loop" target="_blank" rel="noopener">源码 ↗</a> · <a href="https://www.bilibili.com/video/BV1f94H6fEPe/" target="_blank" rel="noopener">创作过程视频 ↗</a></p>
+    </div>
+    <div class="card" style="background: var(--accent-50); border-left: 4px solid var(--accent-600); grid-column: 1 / -1;">
+      <h3 style="margin: 0 0 var(--space-2);">Rokid 黑客松 · 成都站 —— 知镜（zhijing-agent）<span class="badge green">完赛</span></h3>
+      <p style="margin: var(--space-2) 0;">AI 眼镜上的「随身第二大脑」：真机端侧开发，把看到的东西当场问、当场答。单人两天极限开发交付可用的眼镜端 Demo。</p>
+      <ul style="margin: var(--space-2) 0; padding-left: var(--space-5);">
+        <li>单人作战，Rokid AI 眼镜真机开发</li>
+        <li>获颁完赛证书（证书内称「极客精神奖」）</li>
+      </ul>
+      <p class="muted" style="margin: var(--space-2) 0;"><a href="assets/cert-rokid-chengdu-zhijing-2026.jpg" target="_blank" rel="noopener">完赛证书 ↗</a>（点击查看原件）</p>
     </div>
     <div class="card">
       <h3>CWF / OSChina<span class="badge gray">关注</span></h3>
@@ -489,11 +513,27 @@
   </div>
 
   <div class="card proj">
+    <p class="proj-name">笔墨流心 <span class="status">初赛已投递</span> <span class="badge green">知乎黑客松</span></p>
+    <p class="proj-one">可游览的 3D 笔墨空间</p>
+    <div class="proj-row"><span class="proj-k">谁的什么问题</span><span class="proj-v">静态展示讲不清一件作品的空间感——观众想自己走进去、转着看、点开细节。</span></div>
+    <div class="proj-row"><span class="proj-k">我做了什么</span><span class="proj-v">入口动画 + 八座模型场景的互动游览；贴图重采样把模型体积从 32.4 MB 压到 10.27 MB，慢网首屏从 26.5s 降到 10.9s，实拍视觉无损；顺手修掉一个上线多日的对比度缺陷并补静态闸。</span></div>
+    <div class="proj-row"><span class="proj-k">证据</span><span class="proj-v"><a href="https://naughty-chicken-d3ftih1x13c58251-1459612981.tcloudbaseapp.com" target="_blank" rel="noopener">在线可玩 ↗</a>（公网实测可达）· 演示成片 8:54 / 1080p · 冒烟 28/28 / 单测 101/101</span></div>
+  </div>
+
+  <div class="card proj">
+    <p class="proj-name">寻环 · 一个带口红的男人 <span class="status">48H 完赛</span> <span class="badge green">PANDA JAM</span></p>
+    <p class="proj-one">四件道具串起的互动短篇</p>
+    <div class="proj-row"><span class="proj-k">谁的什么问题</span><span class="proj-v">互动叙事常卡在"写好故事却没有可玩的东西"——48 小时里要把叙事、美术、交互、提交一次性收口。</span></div>
+    <div class="proj-row"><span class="proj-k">我做了什么</span><span class="proj-v">用 Ren'Py 把一支口红、一个茶包、一本笔记本、一枚信标做成可探索的四段式短篇，单人完成美术资产与交互逻辑。</span></div>
+    <div class="proj-row"><span class="proj-k">证据</span><span class="proj-v"><a href="https://github.com/jackyjinggit/seek-loop/releases" target="_blank" rel="noopener">下载 Windows 版 ↗</a> · <a href="https://github.com/jackyjinggit/seek-loop" target="_blank" rel="noopener">源码 ↗</a> · <a href="https://www.bilibili.com/video/BV1f94H6fEPe/" target="_blank" rel="noopener">创作记录 ↗</a></span></div>
+  </div>
+
+  <div class="card proj">
     <p class="proj-name">仁谱 renpu <span class="status">已开源 · AGPL-3.0-only</span></p>
     <p class="proj-one">本地人脉关系图谱引擎</p>
     <div class="proj-row"><span class="proj-k">谁的什么问题</span><span class="proj-v">通讯录里躺着几百个联系人，但没人说得清谁是谁的人、哪条关系是真是假。</span></div>
     <div class="proj-row"><span class="proj-k">我做了什么</span><span class="proj-v">本地 SQLite + 六域模型 + 关系边推导 + 微信只读解析 + 15 子命令 CLI / 本地 API，纯 Python 零编译——<strong>数据不出本机</strong>。</span></div>
-    <div class="proj-row"><span class="proj-k">证据</span><span class="proj-v"><span class="muted">仓库公开中（发布后即挂链）</span> · AGPL-3.0-only，开放核心可自由使用与再分发（署名义务除外）· 15 子命令 CLI / 本地 API 8877</span></div>
+    <div class="proj-row"><span class="proj-k">证据</span><span class="proj-v"><a href="https://github.com/jackyjinggit/renpu" target="_blank" rel="noopener">源码仓库 ↗</a> · AGPL-3.0-only，开放核心可自由使用与再分发（署名义务除外）· 15 子命令 CLI / 本地 API 8877</span></div>
   </div>
 
   <div class="card proj">
@@ -545,10 +585,14 @@
     </div>
   </details>
 
-  <h3 style="margin-top: var(--space-6);">参赛凭证</h3>
-  <p class="muted">两件均为<strong>参赛凭证 / 参与证书</strong>，不是获奖证明；按原件如实展示。</p>
+  <h3 style="margin-top: var(--space-6);">完赛与参赛证书</h3>
+  <p class="muted">按原件如实展示：<strong>Rokid 为完赛证书</strong>（内称「极客精神奖」）；知乎与 MoonStone 两件为<strong>参赛凭证 / 参与证书</strong>，不是获奖证明。</p>
   <!-- S2 参赛凭证公开前请确认：S3 官网 FAQ 有「已获奖或已公开发布的项目不得参赛 / 不得一稿多投」，同源迭代是否算重复参赛待组委会答复 -->
   <div class="grid">
+    <figure style="margin: var(--space-3) 0;">
+      <img src="assets/cert-rokid-chengdu-zhijing-2026.jpg" alt="Rokid 黑客松成都站完赛证书，作品知镜 zhijing-agent，极客精神奖" loading="lazy" style="display:block; width:100%; height:auto; border-radius:8px;">
+      <figcaption class="muted" style="margin-top: var(--space-2);">Rokid 黑客松 · 成都站 · <strong>完赛证书</strong>（2026-12）· 单人两天完成 AI 眼镜真机 Demo「知镜 zhijing-agent」，证书上标注的「极客精神奖」为该完赛证书的名称。</figcaption>
+    </figure>
     <figure style="margin: var(--space-3) 0;">
       <img src="assets/cert-zhihu-hackathon-s2-2026.jpg" alt="知乎黑客松校园新锐季参赛凭证，2026年9月19日，证书编号 ZHHK2026S20300501" loading="lazy" style="display:block; width:100%; height:auto; border-radius:8px;">
       <figcaption class="muted" style="margin-top: var(--space-2);">知乎黑客松｜校园新锐季 · <strong>参赛凭证</strong>（2026-09-19）· 证书编号 ZHHK2026S20300501 · 48 小时极限开发，作品「看山 copilot」。原件标题印「荣誉证书」、正文为「参赛凭证」，此处按参与性质标注。</figcaption>
